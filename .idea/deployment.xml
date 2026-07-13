@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PublishConfigData" serverName="oasis" remoteFilesAllowedToDisappearOnAutoupload="false">
+    <serverData>
+      <paths name="oasis">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/var/www/myapp/backend" local="$PROJECT_DIR$" web="/" />
+          </mappings>
+          <excludedPaths>
+            <excludedPath path="/var/www/myapp/backend/vendor" />
+            <excludedPath path="/var/www/myapp/backend/resources" />
+            <excludedPath path="/var/www/myapp/backend/tests" />
+            <excludedPath path="/var/www/myapp/backend/phpunit.xml" />
+            <excludedPath local="true" path="$PROJECT_DIR$/vendor" />
+          </excludedPaths>
+        </serverdata>
+      </paths>
+    </serverData>
+  </component>
+</project>
